@@ -28,7 +28,12 @@ asyncio = "*"
 websocket-client = "*"
 requests_sse = "*"
 orjson = "*"
+<<<<<<< HEAD
 confluent-kafka = "*"
+=======
+fastapi = {extras = ["standard"], version = "*"}
+pymongo = "*"
+>>>>>>> upstream/main
 
 [dev-packages]
 
