@@ -33,7 +33,7 @@ confluent-kafka = "*"
 =======
 fastapi = {extras = ["standard"], version = "*"}
 pymongo = "*"
->>>>>>> upstream/main
+pytest = "*"
 
 [dev-packages]
 
