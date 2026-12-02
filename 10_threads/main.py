@@ -46,7 +46,19 @@ def watcher():
 
 
 def main():
-    pass
+    t1 = threading.Thread(target=producer, name="producer")
+    t2 = threading.Thread(target=watcher, name="watcher")
+    t1.start()
+    t2.start()
+
+    # main function is a third thread - they all share state. 
+    time.sleep(RUN_SECONDS)
+    stop_event.set()  # tell both threads to stop
+
+    t1.join()  # blocks the main thread until this one is done. 
+    t2.join()
+
+    print(f"final state: {shared}")
 
 
 if __name__ == "__main__":
